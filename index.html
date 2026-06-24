@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salud Íntima Femenina: Lo que Nadie te Cuenta | LunovaSalud</title>
+<meta name="description" content="Descubre los secretos mejor guardados sobre la salud íntima femenina. Guía completa escrita por especialistas para mujeres latinas.">
+<meta property="og:title" content="Salud Íntima Femenina: Lo que Nadie te Cuenta">
+<meta property="og:description" content="Guía completa sobre bienestar íntimo femenino para mujeres latinas.">
+<meta property="og:type" content="article">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --rosa:    #e8607a;
+    --rosa2:   #f7e8ec;
+    --verde:   #3a7d6e;
+    --verde2:  #e8f4f1;
+    --gris:    #f8f7f5;
+    --texto:   #2d2d2d;
+    --muted:   #6b6b6b;
+    --border:  #e8e4df;
+  }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: var(--texto);
+    background: #fff;
+    line-height: 1.8;
+    font-size: 17px;
+  }
+
+  /* HEADER */
+  .site-header {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+    background: #fff;
+  }
+  .site-header .inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .site-logo {
+    font-family: 'Georgia', serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--rosa);
+    letter-spacing: -0.5px;
+  }
+  .site-logo span { color: var(--verde); }
+  .site-nav {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .site-nav li { cursor: pointer; }
+  .site-nav li:hover { color: var(--rosa); }
+
+  /* CATEGORY PILL */
+  .category-bar {
+    background: var(--gris);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 0;
+    text-align: center;
+  }
+  .cat-pill {
+    display: inline-block;
+    background: var(--rosa);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 4px 14px;
+    border-radius: 20px;
+  }
+
+  /* ARTICLE */
+  .article-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+  }
+
+  .article-label {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--rosa);
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.25;
+    color: #1a1a1a;
+    margin-bottom: 18px;
+  }
+
+  .subtitle {
+    font-size: 20px;
+    color: var(--muted);
+    font-style: italic;
+    border-left: 3px solid var(--rosa);
+    padding-left: 16px;
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+
+  /* AUTHOR */
+  .author-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+    font-family: Arial, sans-serif;
+  }
+  .author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--rosa2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .author-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--texto);
+  }
+  .author-meta {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .read-time {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--gris);
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+
+  /* HERO IMAGE */
+  .hero-img {
+    width: 100%;
+    height: 340px;
+    background: linear-gradient(135deg, #f7e8ec 0%, #e8f4f1 100%);
+    border-radius: 8px;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    border: 1px solid var(--border);
+  }
+
+  /* BODY TEXT */
+  .article-body p {
+    margin-bottom: 22px;
+    color: #333;
+  }
+
+  .article-body h2 {
+    font-size: 24px;
+    color: #1a1a1a;
+    margin: 36px 0 14px;
+    line-height: 1.3;
+  }
+
+  .article-body h3 {
+    font-size: 19px;
+    color: var(--verde);
+    margin: 28px 0 10px;
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: var(--rosa2);
+    border-left: 4px solid var(--rosa);
+    border-radius: 0 8px 8px 0;
+    padding: 18px 22px;
+    margin: 28px 0;
+    font-style: italic;
+    color: #4a2030;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  /* INFO BOX */
+  .info-box {
+    background: var(--verde2);
+    border: 1px solid #b8ddd6;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+  .info-box-title {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--verde);
+    margin-bottom: 10px;
+  }
+  .info-box ul {
+    padding-left: 18px;
+  }
+  .info-box ul li {
+    margin-bottom: 6px;
+    color: #2d4a44;
+    font-size: 16px;
+  }
+
+  /* NUMBERED LIST STYLED */
+  .styled-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px;
+  }
+  .styled-list li {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+  }
+  .list-num {
+    width: 32px;
+    height: 32px;
+    background: var(--rosa);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .list-text strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 4px;
+    color: #1a1a1a;
+  }
+  .list-text span {
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  /* STAT ROW */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 28px 0;
+  }
+  .stat-item {
+    background: var(--gris);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 14px;
+    text-align: center;
+  }
+  .stat-num {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--rosa);
+    display: block;
+  }
+  .stat-lbl {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* EXPERT QUOTE */
+  .expert-quote {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin: 32px 0;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .expert-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: var(--verde2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+  }
+  .expert-text blockquote {
+    font-style: italic;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+  .expert-name {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--verde);
+  }
+  .expert-title {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* TAGS */
+  .tags-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 32px 0 0;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  .tag {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    background: var(--gris);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 4px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+  .tag:hover { background: var(--rosa2); color: var(--rosa); border-color: var(--rosa); }
+
+  /* RELATED */
+  .related {
+    background: var(--gris);
+    border-top: 1px solid var(--border);
+    padding: 40px 20px;
+    margin-top: 40px;
+  }
+  .related-inner { max-width: 760px; margin: 0 auto; }
+  .related h2 {
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #1a1a1a;
+  }
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .related-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .related-thumb {
+    height: 100px;
+    background: linear-gradient(135deg, #f7e8ec, #e8f4f1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+  }
+  .related-info { padding: 12px 14px; }
+  .related-info h3 { font-size: 14px; line-height: 1.4; margin-bottom: 6px; }
+  .related-info p { font-family: Arial, sans-serif; font-size: 11px; color: var(--muted); }
+
+  /* FOOTER */
+  .site-footer {
+    background: #2d2d2d;
+    color: #999;
+    text-align: center;
+    padding: 28px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .site-footer a { color: #bbb; text-decoration: none; margin: 0 8px; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 26px; }
+    .stats-row { grid-template-columns: 1fr 1fr; }
+    .related-grid { grid-template-columns: 1fr; }
+    .site-nav { display: none; }
+    .read-time { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="inner">
+    <div class="site-logo">Lunova<span>Salud</span></div>
+    <ul class="site-nav">
+      <li>Bienestar</li>
+      <li>Nutrición</li>
+      <li>Salud Femenina</li>
+      <li>Ejercicio</li>
+      <li>Mente</li>
+    </ul>
+  </div>
+</header>
+
+<div class="category-bar">
+  <span class="cat-pill">Salud Femenina</span>
+</div>
+
+<!-- ARTICLE -->
+<main class="article-wrap">
+
+  <div class="article-label">Bienestar íntimo · Guía especializada</div>
+
+  <h1>5 Hábitos que Transforman la Salud Íntima Femenina (y que la mayoría ignora)</h1>
+
+  <div class="subtitle">
+    La salud íntima va mucho más allá de lo que nos enseñaron. Conoce los factores que realmente marcan la diferencia en el bienestar de la mujer latina.
+  </div>
+
+  <div class="author-row">
+    <div class="author-avatar">👩‍⚕️</div>
+    <div>
+      <div class="author-name">Dra. Valentina Ríos</div>
+      <div class="author-meta">Especialista en salud femenina · LunovaSalud · 12 de junio, 2025</div>
+    </div>
+    <div class="read-time">⏱ 6 min de lectura</div>
+  </div>
+
+  <div class="hero-img">🌸</div>
+
+  <div class="article-body">
+
+    <p>Hablar de salud íntima femenina todavía es un tabú en muchos hogares latinoamericanos. Sin embargo, es uno de los pilares más importantes del bienestar general de la mujer. La microbiota vaginal, el equilibrio hormonal y los hábitos diarios tienen un impacto directo en la calidad de vida — y la mayoría de las mujeres no lo saben.</p>
+
+    <p>En LunovaSalud hablamos con especialistas en ginecología y nutrición para traerte los cinco hábitos que más impacto tienen, y que raramente se mencionan en las consultas médicas convencionales.</p>
+
+    <div class="stats-row">
+      <div class="stat-item">
+        <span class="stat-num">7 de 10</span>
+        <div class="stat-lbl">mujeres experimenta algún desequilibrio vaginal en su vida</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">80%</span>
+        <div class="stat-lbl">de los casos se pueden prevenir con hábitos simples</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3x</span>
+        <div class="stat-lbl">más recurrencias en mujeres con microbiota alterada</div>
+      </div>
+    </div>
+
+    <h2>¿Por qué la microbiota vaginal es tan importante?</h2>
+
+    <p>La microbiota vaginal es el conjunto de bacterias que habitan naturalmente en la vagina. Cuando está en equilibrio, estas bacterias — principalmente los lactobacilos — crean un ambiente ácido que protege contra infecciones, hongos y otros patógenos.</p>
+
+    <p>El problema es que este equilibrio es extremadamente sensible. Antibióticos, cambios hormonales, el estrés, la alimentación y hasta el tipo de ropa interior pueden alterarlo en cuestión de días.</p>
+
+    <div class="highlight-box">
+      "La microbiota vaginal es como un escudo invisible. Cuando está fuerte, pocas cosas pueden atravesarlo. Cuando está débil, hasta un simple cambio de clima puede desencadenar molestias."
+    </div>
+
+    <h2>Los 5 hábitos que realmente marcan la diferencia</h2>
+
+    <ul class="styled-list">
+      <li>
+        <div class="list-num">1</div>
+        <div class="list-text">
+          <strong>Cuidar la alimentación fermentada</strong>
+          <span>El yogur natural sin azúcar, el kéfir y los alimentos fermentados aportan lactobacilos que benefician tanto la microbiota intestinal como la vaginal. Son la forma más natural de reforzar el escudo interior.</span>
+        </div>
+      </li>
+      <li>
+        <div class="list-num">2</div>
+        <div class="list-text">
+          <strong>Evitar los jabones íntimos con perfume</strong>
+          <span>La mayoría de los productos de higiene íntima del mercado contienen fragancias y químicos que alteran el pH vaginal. El agua tibia es suficiente para la higiene externa diaria.</span>
+        </div>
+      </li>
+      <li>
+        <div class="list-num">3</div>
+        <div class="list-text">
+          <strong>Gestionar el estrés de forma activa</strong>
+          <span>El cortisol elevado de forma crónica suprime el sistema inmune y altera el equilibrio hormonal, lo que tiene un impacto directo en la salud íntima. El yoga, la meditación y el descanso no son lujos — son medicina.</span>
+        </div>
+      </li>
+      <li>
+        <div class="list-num">4</div>
+        <div class="list-text">
+          <strong>Hidratarse correctamente</strong>
+          <span>La deshidratación afecta las mucosas, incluyendo las vaginales. Beber al menos 2 litros de agua diarios es una de las intervenciones más simples y poderosas para el bienestar íntimo.</span>
+        </div>
+      </li>
+      <li>
+        <div class="list-num">5</div>
+        <div class="list-text">
+          <strong>Apoyo con probióticos específicos</strong>
+          <span>Los probióticos con cepas de Lactobacillus rhamnosus y Lactobacillus reuteri han demostrado en múltiples estudios clínicos su capacidad para restaurar y mantener la microbiota vaginal saludable. No todos los probióticos son iguales — la cepa importa.</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="expert-quote">
+      <div class="expert-avatar">👩‍🔬</div>
+      <div class="expert-text">
+        <blockquote>"Veo a diario mujeres que han probado de todo sin resultados duraderos. El punto de quiebre siempre es el mismo: no se trata el origen, solo el síntoma. La microbiota es el origen."</blockquote>
+        <div class="expert-name">Dra. Carolina Mendoza</div>
+        <div class="expert-title">Ginecóloga y especialista en microbioma · Bogotá, Colombia</div>
+      </div>
+    </div>
+
+    <h2>¿Cuándo buscar apoyo adicional?</h2>
+
+    <p>Si experimentas episodios recurrentes de flujo anormal, picazón, ardor o molestias durante las relaciones, es señal de que la microbiota necesita apoyo activo. En estos casos, los hábitos son necesarios pero no siempre suficientes.</p>
+
+    <div class="info-box">
+      <div class="info-box-title">✅ Señales de una microbiota vaginal saludable</div>
+      <ul>
+        <li>Flujo claro o blancuzco sin olor fuerte</li>
+        <li>Sin picazón ni ardor en el día a día</li>
+        <li>pH vaginal entre 3.8 y 4.5</li>
+        <li>Ciclos menstruales regulares</li>
+        <li>Ausencia de infecciones recurrentes</li>
+      </ul>
+    </div>
+
+    <h3>Lo que dice la ciencia sobre los probióticos vaginales</h3>
+
+    <p>Un meta-análisis publicado en el Journal of Lower Genital Tract Disease analizó 23 estudios clínicos sobre el uso de Lactobacillus en la salud vaginal femenina. Los resultados mostraron una reducción significativa en la recurrencia de infecciones vaginales en el grupo que usó probióticos específicos comparado con el grupo control.</p>
+
+    <p>La clave está en la cepa, la dosis y la constancia. Los suplementos genéricos de probióticos intestinales no tienen el mismo efecto que las fórmulas diseñadas específicamente para el ecosistema vaginal.</p>
+
+    <p>La buena noticia es que la ciencia avanza rápido en este campo y hoy existen opciones accesibles, formuladas con evidencia clínica, que cualquier mujer puede incorporar a su rutina diaria sin necesidad de receta médica.</p>
+
+    <h2>Conclusión</h2>
+
+    <p>La salud íntima femenina es un tema que merece más atención, conversación y educación. Pequeños cambios de hábito, combinados con el apoyo nutricional adecuado, pueden marcar una diferencia enorme en la calidad de vida. No esperes a que aparezcan los síntomas — el mejor momento para cuidar tu microbiota es hoy.</p>
+
+    <p><em>Este artículo es de carácter informativo y no reemplaza la consulta con un profesional de la salud.</em></p>
+
+  </div>
+
+  <div class="tags-row">
+    <span class="tag">Salud femenina</span>
+    <span class="tag">Microbiota vaginal</span>
+    <span class="tag">Probióticos</span>
+    <span class="tag">Bienestar íntimo</span>
+    <span class="tag">Lactobacilos</span>
+    <span class="tag">Nutrición</span>
+    <span class="tag">Hábitos saludables</span>
+  </div>
+
+</main>
+
+<!-- RELATED ARTICLES -->
+<section class="related">
+  <div class="related-inner">
+    <h2>También te puede interesar</h2>
+    <div class="related-grid">
+      <div class="related-card">
+        <div class="related-thumb">🥗</div>
+        <div class="related-info">
+          <h3>Alimentación antiinflamatoria para la mujer moderna</h3>
+          <p>Bienestar · 5 min de lectura</p>
+        </div>
+      </div>
+      <div class="related-card">
+        <div class="related-thumb">🧘‍♀️</div>
+        <div class="related-info">
+          <h3>Cómo el estrés afecta tu ciclo menstrual</h3>
+          <p>Salud Femenina · 4 min de lectura</p>
+        </div>
+      </div>
+      <div class="related-card">
+        <div class="related-thumb">💊</div>
+        <div class="related-info">
+          <h3>Guía completa de probióticos: ¿cuál elegir?</h3>
+          <p>Nutrición · 7 min de lectura</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p><strong style="color:#ddd">LunovaSalud</strong> — Tu guía de bienestar en español</p>
+  <p style="margin-top:8px">
+    <a href="#">Inicio</a>
+    <a href="#">Sobre nosotros</a>
+    <a href="#">Política de privacidad</a>
+    <a href="#">Contacto</a>
+  </p>
+  <p style="margin-top:12px">© 2025 LunovaSalud. Todos los derechos reservados.<br>
+  Este sitio es de carácter informativo. Consulta siempre con un profesional de la salud.</p>
+</footer>
+
+</body>
+</html>
